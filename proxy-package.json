@@ -1,0 +1,21 @@
+{
+  "name": "bitebit-cors-proxy",
+  "version": "1.0.0",
+  "description": "Local CORS proxy server for BiteBit Recipe app development",
+  "main": "dev-proxy.js",
+  "scripts": {
+    "start": "node dev-proxy.js",
+    "dev": "nodemon dev-proxy.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "http-proxy-middleware": "^2.0.6",
+    "cors": "^2.8.5"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  },
+  "keywords": ["cors", "proxy", "development", "bitebit"],
+  "author": "BiteBit Recipe App",
+  "license": "MIT"
+}
